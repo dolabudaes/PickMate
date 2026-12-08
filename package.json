@@ -1,0 +1,20 @@
+{
+  "name": "pickmate",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/expo"
+  ],
+  "scripts": {
+    "dev": "npm run dev:expo",
+    "dev:api": "uvicorn app.main:app --host 0.0.0.0 --port 8011 --app-dir apps/api",
+    "dev:worker": "PYTHONPATH=apps/api python -m app.task_worker",
+    "dev:expo": "npm --workspace @pickmate/expo run start",
+    "dev:expo:web": "npm --workspace @pickmate/expo run web",
+    "build:web": "EXPO_NO_DOTENV=1 EXPO_PUBLIC_ACCOUNT_MODE=true EXPO_PUBLIC_DEMO_MODE=false npm --workspace @pickmate/expo run build:web",
+    "ios": "npm --workspace @pickmate/expo run ios",
+    "android": "npm --workspace @pickmate/expo run android",
+    "typecheck": "npm --workspace @pickmate/expo run typecheck"
+  }
+}

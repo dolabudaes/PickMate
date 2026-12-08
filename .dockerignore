@@ -1,0 +1,17 @@
+**
+!package.json
+!package-lock.json
+!apps/
+!apps/expo/
+!apps/expo/**
+apps/expo/node_modules/
+apps/expo/.expo/
+apps/expo/dist/
+apps/expo/.env*
+!apps/api/
+!apps/api/app/
+!apps/api/app/**
+apps/api/app/**/__pycache__/
+!apps/api/requirements.txt
+!deploy/
+!deploy/Caddyfile

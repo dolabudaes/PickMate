@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "PickMate",
+    "slug": "pickmate",
+    "scheme": "pickmate",
+    "version": "0.1.0",
+    "icon": "./assets/pickmate-icon.png",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "name": "PickMate"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.pickmate.mobile",
+      "infoPlist": { "NSAppTransportSecurity": { "NSAllowsLocalNetworking": true } }
+    },
+    "android": {
+      "package": "com.pickmate.mobile",
+      "adaptiveIcon": { "foregroundImage": "./assets/pickmate-adaptive-foreground.png", "backgroundColor": "#BC4637" }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-dev-client",
+      "expo-secure-store",
+      "expo-notifications"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
